@@ -45,7 +45,7 @@ ehthumbs.db
 Thumbs.db
 
 # Sensitive files - API Keys and Configuration
-gemini_config.py
+# gemini_config.py  # Commented out - including this file in repo
 *.key
 *.pem
 config.py
